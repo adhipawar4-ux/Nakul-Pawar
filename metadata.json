@@ -1,0 +1,6 @@
+{
+  "name": "CampusDesk",
+  "description": "Smart college academic portal for capstone project tracking, attendance monitoring, viva preparation, and SGPA calculation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
